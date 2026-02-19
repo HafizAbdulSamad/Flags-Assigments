@@ -1,0 +1,65 @@
+.main {
+    border: 2px solid;
+    height: 300px;
+    width: 600px;
+}
+.a {
+    height: 100px;
+    width: 600px;
+    background-color: #0066b3;
+}
+.b {
+
+    height: 100px;
+    width: 600px;
+    background-color: black;
+}
+c. {
+    height: 100px;
+    width: 600px;
+    background-color: white;
+}
+
+.second {
+    border: 2px solid;
+    height: 300px;
+    width: 600px;
+}
+.d {
+    height: 100px;
+    width: 600px;
+    background-color: green;
+}
+.e {
+
+    height: 100px;
+    width: 600px;
+    background-color: yellow;
+}
+.f {
+    height: 100px;
+    width: 600px;
+    background-color: #265cad;
+}
+
+.third {
+    border: 2px solid;
+    height: 300px;
+    width: 600px;
+}
+.g {
+    height: 100px;
+    width: 600px;
+    background-color: #2bb673;
+}
+.h {
+
+    height: 100px;
+    width: 600px;
+    background-color: white;
+}
+.i {
+    height: 100px;
+    width: 600px;
+    background-color: #7bafde;
+}
